@@ -1,0 +1,80 @@
+####################################
+# General
+####################################
+.DS_Store
+Thumbs.db
+
+####################################
+# Python
+####################################
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+*.log
+*.tmp
+*.swp
+
+####################################
+# Jupyter
+####################################
+.ipynb_checkpoints/
+
+####################################
+# R / RStudio
+####################################
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+####################################
+# Virtual environments
+####################################
+venv/
+.env/
+.venv/
+
+####################################
+# Data files (DO NOT COMMIT)
+####################################
+data/
+*.csv
+*.tsv
+*.txt
+*.xlsx
+*.rds
+
+# allow example / mapping files
+!data/example*
+!data/gwas_dataset_mapping_validated.csv
+
+####################################
+# GWAS / MR intermediate files
+####################################
+iv_*.csv
+harmonised_data.csv
+mr_presso_results.txt
+
+####################################
+# Figures & outputs
+####################################
+figures/
+plots/
+*.png
+*.pdf
+*.svg
+
+####################################
+# OS / IDE
+####################################
+.vscode/
+.idea/
+
+####################################
+# Archive
+####################################
+*.zip
+*.tar.gz
